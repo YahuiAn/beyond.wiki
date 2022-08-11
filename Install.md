@@ -21,10 +21,19 @@ windows 电脑可以在“设置-系统-关于”页面查看系统类型
 
 如上图所示，我的电脑需要选择 beyond-${latest}-windows-amd64.zip 版本
 
+## 运行
 
+以 windows 电脑为例，下载成功并解压后，直接双击 ``beyond.exe``，在弹出的蓝色框中选择“更多信息”后，点击**任要运行**
 
+<img src="https://user-images.githubusercontent.com/39142491/184160309-5a1e182b-8525-4782-b27b-57ea77bd5688.png" height="50%" width="50%">
 
+此时页面会弹出如下类似的小黑框，将其最小化即可（如要停止运行软件，直接关闭该窗口即可）
 
+<img src="https://user-images.githubusercontent.com/39142491/184161940-6fd215ce-ff77-4f33-b37d-093498271f96.png" height="50%" width="50%">
+
+打开浏览器输入 http://localhost:2022/ 即可正常使用
+
+![image](https://user-images.githubusercontent.com/39142491/184162596-8a3006d1-730c-4788-b949-444abe94d6b0.png)
 
 
 
