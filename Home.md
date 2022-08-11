@@ -1,1 +1,1 @@
-Welcome to the beyond wiki!
+[软件安装](https://github.com/YahuiAn/beyond/wiki/Install)
