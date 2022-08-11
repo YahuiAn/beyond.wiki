@@ -35,7 +35,7 @@ windows 电脑可以在“设置-系统-关于”页面查看系统类型
 
 ![image](https://user-images.githubusercontent.com/39142491/184162596-8a3006d1-730c-4788-b949-444abe94d6b0.png)
 
-
+如果操作出问题了，可以[寻求帮助](https://github.com/YahuiAn/beyond/discussions)~
 
 
 
