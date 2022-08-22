@@ -39,7 +39,7 @@ windows 电脑可以在“设置-系统-关于”页面查看系统类型
 
 ![image](https://user-images.githubusercontent.com/39142491/185798997-debc93a2-9216-459d-8209-8aa75b859469.png)
 
-然后双击 ``beyond.exe``，此时软件会以后台的形式运行，可以在任务管理器中看到其进程
+然后双击 ``beyond.exe``，此时软件会以后台的形式运行，可以在任务管理器中看到其进程（如果要关闭软件，直接结束进程即可）
 
 ![image](https://user-images.githubusercontent.com/39142491/185799491-f7198b4b-19f1-431b-863d-1ac7f8e8fbb2.png)
 
